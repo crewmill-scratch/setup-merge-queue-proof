@@ -10,8 +10,7 @@ product:
     - CI result
 landing:
   queue:
-    engine: github
-    freezeVariable: MERGE_QUEUE_FREEZE
+    engine: none
 builderSeats:
   - role: platform
     slots: 2
